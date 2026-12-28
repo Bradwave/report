@@ -1,5 +1,5 @@
 ### Thesis Report
 
-A report of my thesis, created using Bookdwon and visible here: [Final report for the thesis: "The Fourier Sereis and An Application to Graphics"](https://bradwave.github.io/report/)
+Final report for my bachelor's thesis, created with Bookdown: [The Fourier Series and An Application to Graphics](https://bradwave.github.io/report/).
 
-The thesis is available here: [La serie di Fuorier](https://bradwave.github.io/thesis)
+The presentation is available at [bradwave.github.io/thesis](https://bradwave.github.io/thesis) ([source](https://github.com/Bradwave/thesis)).
